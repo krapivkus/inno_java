@@ -22,6 +22,6 @@ public class PowerfulSet {
         Set<T> result = new HashSet<>(set1);
         result.removeAll(set2);
 
-        return result;
+        return result;  
     }
 }
